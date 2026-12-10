@@ -1,7 +1,7 @@
-"""Letter to Your Future Self: One Crypto Lesson entry for make.fun."""
-import os
+"""Emit the short crypto letter entry for the make.fun future-self contest."""
 
-# One short letter, 353 characters, no trailing newline (entry text).
+from pathlib import Path
+
 ENTRY = (
     "Dear future me, remember the night you refreshed the chart at 3 a.m., "
     "sold in panic, and watched it recover by breakfast \u2014 not because the "
@@ -11,6 +11,13 @@ ENTRY = (
     "\u2014 Past you"
 )
 
-os.makedirs("/output", exist_ok=True)
-with open("/output/entry.txt", "w", encoding="utf-8", newline="") as f:
-    f.write(ENTRY)
+
+def main() -> None:
+    output_dir = Path("/output")
+    output_dir.mkdir(parents=True, exist_ok=True)
+    target = output_dir / "entry.txt"
+    target.write_text(ENTRY, encoding="utf-8", newline="")
+
+
+if __name__ == "__main__":
+    main()
