@@ -1,7 +1,7 @@
 """Letter to Your Future Self: One Crypto Lesson entry for make.fun."""
 import os
 
-# One short letter, 353 characters, no trailing newline.
+# One short letter, 353 characters, no trailing newline (entry text).
 ENTRY = (
     "Dear future me, remember the night you refreshed the chart at 3 a.m., "
     "sold in panic, and watched it recover by breakfast \u2014 not because the "
